@@ -32,18 +32,18 @@ In addition to software development, I am deeply focused on cloud technologies, 
 [![My Skills](https://skillicons.dev/icons?i=idea,vscode,visualstudio,figma,docker,git,github,postman,kafka,grafana,rabbitmq,prometheus&perline=4)](https://skillicons.dev)
 
 
-
-
-
-
-
-
 <hr/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Avishka14/Avishka14/output/github-contribution-grid-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
+  <img
+    alt="Pacman contribution graph"
+    src="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
 </picture>
 
 <hr/>
