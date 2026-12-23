@@ -1,51 +1,27 @@
+## Hi there, I'm Avishka Chamod
 
-## Hi there! 👋 
+I'm a **Software Engineering undergraduate** from Sri Lanka, passionate about **full-stack development** and **cloud computing**.
 
-I'm **Avishka Chamod**,
-an undergraduate software engineering student based in Sri Lanka. Passionate about coding and eager to learn new technologies!
 ## About Me
 
-I am currently pursuing my degree in Software Engineering, with a strong passion for building modern, scalable, and user-friendly applications. My core interest lies in full-stack development, where I work with technologies such as React.js, Spring Boot, Java, and MySQL to design and develop complete solutions. Through my projects, I have gained valuable experience in system design, application architecture, and problem-solving, while continuously exploring new programming languages and frameworks to broaden my skill set.
+I build modern, scalable, and user-friendly applications, and my projects have given me experience in system design, application architecture, and problem-solving. My goal is to become a **Cloud Expert**, with a focus on **AWS**, creating secure and reliable cloud-native systems.
 
-In addition to software development, I am deeply focused on cloud technologies, with a particular emphasis on AWS and other major cloud service providers. My goal is to become a Cloud Expert, leveraging cloud-native solutions to create secure, reliable, and scalable systems that can meet the needs of modern applications. I am committed to continuous learning and growth, and I am always seeking opportunities to collaborate on innovative projects, contribute to impactful solutions, and gain hands-on experience in both cloud computing and full-stack engineering.
+I'm always open to collaborating on innovative projects and learning new technologies.
 
-## Skills & Technologies
+## Tech Stack
 
-- **Front-End (Core + UI Libraries)**
-  <br/>
-  <br/>
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,materialui,jquery&perline=4)](https://skillicons.dev)
+**Front-End:** `HTML` `CSS` `JavaScript` `React` `Tailwind CSS` `Bootstrap` `Material UI` `jQuery`
 
-- **Back-End (Languages & Frameworks)**
-  <br/>
-  <br/>
-[![My Skills](https://skillicons.dev/icons?i=java,spring,php,python&perline=4)](https://skillicons.dev)
+**Back-End:** `Java` `Spring Boot` `PHP` `Python`
 
-- **Databases & ORM**
-  <br/>
-  <br/>
-[![My Skills](https://skillicons.dev/icons?i=mysql,hibernate,sqlite,postgresql&perline=4)](https://skillicons.dev)
+**Databases & ORM:** `MySQL` `PostgreSQL` `SQLite` `Hibernate`
 
-- **Tools, DevOps & Ecosystem**
-  <br/>
-  <br/>
-[![My Skills](https://skillicons.dev/icons?i=idea,vscode,visualstudio,figma,docker,git,github,postman,kafka,grafana,rabbitmq,prometheus&perline=4)](https://skillicons.dev)
+**Tools & DevOps:** `Git` `GitHub` `Docker` `Kafka` `RabbitMQ` `Prometheus` `Grafana` `Postman` `Figma` `IntelliJ IDEA` `VS Code` `Visual Studio`
 
-
-<hr/>
+---
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph-dark.svg">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
-  <img
-    alt="Pacman contribution graph"
-    src="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Avishka14/Avishka14/output/pacman-contribution-graph.svg">
 </picture>
-
-<hr/>
-
-
